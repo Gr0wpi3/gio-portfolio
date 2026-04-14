@@ -1,0 +1,114 @@
+body {
+  background-color: powderblue; 
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: rgb(39, 39, 104);
+  font-size: 300%;
+  font-family: Helvetica;
+  text-align: center;
+}
+
+.img-center {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+h1{
+  font-size: 300%;
+}
+h2, h3, h4, h5, h6 {
+  font-size: 200%;
+}
+
+.content {
+    width: 500px;   /* match your image width */
+    margin: 0 auto;
+}
+
+.content p, 
+.content h3 {
+    text-align: left;    /* aligns text to image edge */
+}
+
+p {
+  color: rgb(39, 39, 104);
+  font-size: 150%;
+  font-family: Helvetica;
+  text-align: left; /* or justify */
+  margin: 5px;
+}
+.img-center img {
+    width: 100%;
+    display: block;
+}
+
+a {
+  color: rgb(56, 56, 170);
+  font-size: 150%;
+}
+.center-links {
+    text-align: center;
+}
+
+.center {
+    text-align: center;
+}
+.skills {
+  text-align: center;
+  font-size: 150%;
+  font-family: Helvetica;
+}
+.skills ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  margin-top: 0;
+}
+.skills li {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 20px;
+  background: rgb(39, 39, 104);
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.skills p {
+  text-align: center;
+  margin-bottom: 5px;
+}
+.skills h6 {
+  margin-bottom: 20px;
+  margin-top: 0px;
+}
+.footer p {
+  text-align:center;
+  margin-top: 0px;
+}
+
+.skills li a {
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+}
+.content {
+    width: 600px;        /* slightly wider = better readability */
+    margin: 0 auto;
+}
+
+.content p {
+    text-align: left;
+    line-height: 1.6;    /* 🔥 improves readability */
+}
+
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+    text-align: left;
+    margin-top: 20px;
+}
